@@ -1,0 +1,316 @@
+
+
+.main-header{
+    padding: 10px 0;
+}
+
+
+.header-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+.logo{
+    height: 60px;
+    width: auto;
+}
+
+.logo_text{
+    font-size: 9px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo_subtext{
+    font-size: 8px;
+    color: gray;
+    margin: 0;
+}
+
+.logo_text_en{
+    font-size: 9px;
+    font-weight: bold;
+    color: red;
+    margin: 0;
+}
+
+.logo_textbox p{
+    margin: 0;
+    line-height: 1.2;
+}
+
+
+.rolls-ad{
+    height: 70px;
+    width: auto;
+    cursor: pointer;
+}
+
+
+.route-box{
+    background: #fff;
+    border-radius: 30px;
+    padding: 8px 15px;
+    max-width: 380px;
+    width: 100%;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+
+.icon-box{
+    width: 32px;
+    height: 32px;
+    background: #f2f2f2;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.route-text h6{
+    font-size: 13px;
+    margin: 0;
+}
+
+.route-text small{
+    font-size: 11px;
+}
+.header-enquiry{
+    border: 1px solid gray;
+    border-radius: 30px;
+}
+
+
+.kerala-pic{
+    height: 70px;
+    width: auto;
+}
+
+
+
+@media (max-width: 768px){
+
+    .header-top{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .header-logo{
+        justify-content: center;
+    }
+
+    .route-box{
+        max-width: 90%;
+    }
+
+    .kerala-pic{
+        height: 50px;
+    }
+}
+
+
+
+.office-section{
+    background: #eaf6ef;   
+    padding: 60px 20px;
+}
+
+.office-title{
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.office-sub{
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.office-section p{
+    font-size: 15px;
+    margin: 5px 0;
+    color: #333;
+}
+
+
+
+.office-btn{
+    margin-top: 20px;
+    padding: 12px 35px;
+    font-size: 15px;
+    border-radius: 6px;
+}
+.nav-item a.active{
+  background: #fff;
+  color: green;
+  padding: 5px 12px;
+  border-radius: 5px;
+}
+
+.cancellation-section{
+    background-color: #f4f6f8;
+    padding: 80px 0;
+    min-height: 70vh;
+}
+
+
+.cancel-card{
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+
+.cancel-title{
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+
+.cancel-subtext{
+    color: #666;
+    margin-bottom: 25px;
+}
+
+
+.cancel-input{
+    height: 50px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+
+.cancel-btn{
+    background-color: #e53935;
+    color: #fff;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.cancel-btn:hover{
+    background-color: #c62828;
+}
+
+.hero-section{
+    background: url("https://staticassets.onlineksrtcswift.com/images/onlineksrtcswift.com-slider1-0-1756466278.jpg") no-repeat center center/cover;
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 0;
+}
+
+
+.booking-box{
+    background: rgba(255,255,255,0.95);
+    border-radius: 12px;
+    padding: 25px;
+
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+
+
+/* Booking Card */
+.booking-card{
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.2);
+}
+
+/* Tabs */
+.booking-tabs{
+    display: flex;
+    border-bottom: 2px solid #eee;
+}
+
+.tab-btn{
+    flex: 1;
+    border: none;
+    background: none;
+    padding: 10px;
+    font-weight: bold;
+    color: #666;
+    cursor: pointer;
+}
+
+.tab-btn.active{
+    color: green;
+    border-bottom: 3px solid green;
+}
+
+/* Trip Type */
+.trip-type{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.trip-btn{
+    border: 1px solid green;
+    background: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    color: green;
+    font-size: 14px;
+}
+
+.trip-btn.active{
+    background: #e6f5ea;
+}
+
+/* Labels */
+.booking-card label{
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 3px;
+}
+
+/* Inputs */
+.booking-card .form-control{
+    font-size: 14px;
+    padding: 8px 10px;
+}
+
+/* Search Button */
+.btn-search{
+    width: 100%;
+    background: #e63900;
+    border: none;
+    padding: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-search:hover{
+    background: #cc3200;
+}
+
+
+
+
+
+
+
+
+
